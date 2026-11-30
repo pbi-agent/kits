@@ -1,0 +1,14 @@
+{
+  "servers": {
+    "powerbi-modeling-mcp": {
+      "type": "stdio",
+      "command": "bun",
+      "args": [
+        "x",
+        "@microsoft/powerbi-modeling-mcp@latest",
+        "--start",
+        "--accept-eula"
+      ]
+    }
+  }
+}

@@ -16,15 +16,17 @@ pbi-agent kits add --kit coding --list   # preview without writing anything
 
 ## Current Kit Catalog
 
-| Kit | Skills | Commands | Sub-agents |
-| --- | --- | --- | --- |
-| `kits/coding` | none | `plan`, `plan-interactive`, `execute`, `review`, `code-quality-review`, `fix-review`, `commit`, `orchestrate`, `refine-task` | `explorer`, `planner`, `worker`, `code-reviewer` |
-| `kits/powerbi` | `powerbi`, `powerbi-audit` | `plan`, `execute`, `review` | `explorer` |
-| `kits/research` | `research-lab`, `rsi`, `to-html` | `refine-task`, `plan` | `explorer`, `planner`, `worker` |
-| `kits/customize` | `skill-creator`, `compress` | `retrospective` | none |
+| Kit | Skills | Commands | Sub-agents | MCP servers |
+| --- | --- | --- | --- | --- |
+| `kits/coding` | none | `plan`, `plan-interactive`, `execute`, `review`, `code-quality-review`, `fix-review`, `commit`, `orchestrate`, `refine-task` | `explorer`, `planner`, `worker`, `code-reviewer` | none |
+| `kits/powerbi` | `powerbi`, `powerbi-audit` | `plan`, `execute`, `review` | `explorer` | `powerbi-modeling-mcp` |
+| `kits/research` | `research-lab`, `rsi`, `to-html` | `refine-task`, `plan` | `explorer`, `planner`, `worker` | none |
+| `kits/customize` | `skill-creator`, `compress` | `retrospective` | none | none |
 
 Every kit also ships an `AGENTS.md` with short instructions on how its parts
-work together. No kit in this catalog adds MCP servers yet.
+work together. The `powerbi` kit also registers the Power BI Modeling MCP
+server (`powerbi-modeling-mcp`, launched with `bun x`, so Bun must be
+installed). Restart the session after installing to load it.
 
 ## Kit layout
 
