@@ -19,7 +19,7 @@ pbi-agent kits add --kit coding --list   # preview without writing anything
 | Kit | Skills | Commands | Sub-agents | MCP servers |
 | --- | --- | --- | --- | --- |
 | `kits/coding` | none | `plan`, `plan-interactive`, `execute`, `review`, `code-quality-review`, `fix-review`, `commit`, `orchestrate`, `refine-task` | `explorer`, `planner`, `worker`, `code-reviewer` | none |
-| `kits/powerbi` | `powerbi`, `powerbi-audit` | `plan`, `execute`, `review` | `explorer` | `powerbi-modeling-mcp` |
+| `kits/powerbi` | `powerbi-audit`, `powerbi-factory-ops`, `powerbi-report-cli`, `powerbi-semantic-model` | none | none | `powerbi-modeling-mcp` |
 | `kits/research` | `research-lab`, `rsi`, `to-html` | `refine-task`, `plan` | `explorer`, `planner`, `worker` | none |
 | `kits/customize` | `skill-creator`, `compress` | `retrospective` | none | none |
 
